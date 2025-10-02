@@ -1,0 +1,191 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #174e96;
+  color: #fff;
+}
+
+/* Navigation */
+header.top-nav {
+  background: #f4f4f4;
+  color: #174e96;
+  display: flex;
+  align-items: center;
+  padding: 15px;
+}
+.logo {
+  flex: 1;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+nav.menu-nav button {
+  background: transparent;
+  border: none;
+  color: #174e96;
+  font-size: 1.1rem;
+  margin: 0 10px;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+nav.menu-nav button:hover,
+nav.menu-nav button.active {
+  background-color: #0077cc;
+  color: white;
+}
+.logout-btn {
+  margin-left: 20px;
+  background: #ff4d4d;
+  color: white;
+}
+
+/* Sections */
+section {
+  padding: 40px 30px;
+  min-height: 400px;
+}
+.hidden { display: none; }
+
+/* Home links */
+.home-link {
+  cursor: pointer;
+  color: #fff;
+  text-decoration: underline;
+  margin-right: 20px;
+}
+
+/* Login Page */
+#loginPage {
+  max-width: 350px;
+  margin: 100px auto;
+  background: #fff;
+  color: #333;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+#loginPage label, #loginPage select, #loginPage input, #loginPage button {
+  display: block;
+  width: 100%;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+#loginPage select, #loginPage input {
+  padding: 8px;
+}
+#loginPage button {
+  background: #0077cc;
+  color: white;
+  border: none;
+  padding: 10px 0;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* Tasks Section */
+.progress-container {
+  width: 100%;
+  background: #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 25px;
+  margin: 10px 0 20px 0;
+}
+.progress-bar {
+  height: 100%;
+  background: green;
+  width: 0%;
+  transition: width 0.4s ease-in-out;
+}
+.weekly-bar { background: blue; }
+.qc-notice { color: darkblue; font-weight: bold; margin-top: 20px; }
+
+/* Forms */
+form input, form textarea {
+  padding: 8px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+  border: 1px solid #aaa;
+}
+form button {
+  background: #0077cc;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Tables */
+table, th, td {
+  border: 1px solid #aaa;
+  border-collapse: collapse;
+  padding: 10px;
+  text-align: center;
+  color: #333;
+}
+table { width: 100%; margin-top: 20px; }
+
+/* Employees Section */
+#employeesSection {
+  max-width: 900px;
+  margin: auto;
+  background: #0f2448;
+  padding: 30px;
+  border-radius: 10px;
+  color: white;
+}
+#employeesSection button {
+  margin-bottom: 20px;
+  padding: 10px 16px;
+  background: #0077cc;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+}
+#employeeModal {
+  display: none;
+  position: fixed;
+  top:0; left:0; right:0; bottom:0;
+  background: rgba(0,0,0,0.7);
+  z-index: 1000;
+}
+#employeeModalContent {
+  background: #fff;
+  color: #000;
+  max-width: 500px;
+  margin: 80px auto;
+  padding: 20px;
+  border-radius: 8px;
+  position: relative;
+}
+#employeeModalContent h3 { margin-top: 0; }
+#employeeModalContent label { display: block; margin-top: 10px; }
+#employeeModalContent input { width: 100%; padding: 8px; margin-top: 6px; border-radius: 5px; border: 1px solid #ccc; }
+#employeeModalContent button { margin-top: 15px; padding: 12px 18px; border-radius: 5px; }
+#employeeModalContent button#cancelBtn { background: #aaa; margin-left: 10px; }
+/* Hint styles (Login Page) */
+.hint {
+  font-size: 0.9rem;
+  color: #888;   /* faded gray so it looks like a hint */
+  margin: 5px 0 15px;
+}
+
+#showHintLink {
+  display: inline-block;
+  font-size: 0.9rem;
+  color: #0077cc;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-bottom: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
